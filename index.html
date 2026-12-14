@@ -1,0 +1,590 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex,nofollow" />
+    <title>2〜3年続くサービスの3案｜検討資料</title>
+    <style>
+      :root {
+        --blue: #0068b6;
+        --red: #fb4113;
+        --ink: #221714;
+        --wash: #f1f6fb;
+        --warm: #fff3ee;
+        --line: #c9d6e2;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html {
+        -webkit-text-size-adjust: 100%;
+      }
+      body {
+        margin: 0;
+        background: #fff;
+        color: var(--ink);
+        font-family:
+          "Noto Sans JP", "Hiragino Sans", "Yu Gothic UI", "Meiryo", sans-serif;
+        font-size: 17px;
+        line-height: 1.85;
+      }
+      .wrap {
+        max-width: 1040px;
+        margin: 0 auto;
+        padding: 0 24px;
+      }
+      header.top {
+        background: var(--ink);
+        color: #fff;
+        padding: 56px 0 48px;
+        border-bottom: 8px solid var(--red);
+      }
+      .tag {
+        display: inline-block;
+        background: var(--red);
+        color: #fff;
+        font-weight: 700;
+        padding: 2px 14px;
+        font-size: 17px;
+        margin-bottom: 18px;
+      }
+      h1 {
+        font-size: 40px;
+        line-height: 1.35;
+        margin: 0 0 16px;
+        font-weight: 800;
+      }
+      header.top p {
+        font-size: 20px;
+        margin: 0;
+        max-width: 840px;
+      }
+      header.top .meta {
+        margin-top: 22px;
+        font-size: 17px;
+      }
+      section {
+        padding: 56px 0 8px;
+      }
+      h2 {
+        font-size: 30px;
+        line-height: 1.4;
+        margin: 0 0 8px;
+        color: var(--blue);
+        font-weight: 800;
+      }
+      h2 .no {
+        display: inline-block;
+        color: var(--red);
+        font-size: 22px;
+        margin-right: 12px;
+        letter-spacing: 0.04em;
+      }
+      .lead {
+        font-size: 19px;
+        margin: 0 0 24px;
+        font-weight: 500;
+      }
+      h3 {
+        font-size: 24px;
+        margin: 32px 0 10px;
+        font-weight: 700;
+      }
+      p {
+        margin: 0 0 16px;
+      }
+      ul,
+      ol {
+        margin: 0 0 16px;
+        padding-left: 1.4em;
+      }
+      li {
+        margin-bottom: 6px;
+      }
+      strong {
+        font-weight: 700;
+      }
+
+      .three {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 16px;
+        margin: 24px 0 8px;
+      }
+      .type {
+        border: 2px solid var(--ink);
+        padding: 20px 20px 18px;
+        background: #fff;
+      }
+      .type.main {
+        background: var(--warm);
+        border-color: var(--red);
+        border-width: 4px;
+      }
+      .type .k {
+        font-weight: 800;
+        color: var(--red);
+        font-size: 19px;
+      }
+      .type .t {
+        font-weight: 800;
+        font-size: 24px;
+        line-height: 1.4;
+        margin: 4px 0 8px;
+      }
+      .type .p {
+        font-weight: 800;
+        font-size: 20px;
+        color: var(--blue);
+        margin-top: 10px;
+      }
+
+      table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 12px 0 20px;
+        font-size: 17px;
+      }
+      th,
+      td {
+        border: 1px solid var(--line);
+        padding: 12px 14px;
+        text-align: left;
+        vertical-align: top;
+        line-height: 1.7;
+      }
+      thead th {
+        background: var(--ink);
+        color: #fff;
+        font-weight: 700;
+        border-color: var(--ink);
+      }
+      tbody th {
+        background: var(--wash);
+        font-weight: 700;
+        width: 20%;
+      }
+      td.pick,
+      thead th.pick {
+        background: var(--warm);
+        color: var(--ink);
+      }
+      thead th.pick {
+        border-color: var(--line);
+      }
+
+      .plan {
+        border-top: 8px solid var(--blue);
+        margin: 28px 0 8px;
+      }
+      .plan.main {
+        border-top-color: var(--red);
+      }
+      .plan h3 {
+        margin: 18px 0 4px;
+        font-size: 26px;
+      }
+      .plan h3 span {
+        color: var(--red);
+        margin-right: 10px;
+      }
+      .plan .one {
+        font-size: 19px;
+        font-weight: 500;
+        margin-bottom: 8px;
+      }
+
+      .box {
+        background: var(--wash);
+        border-left: 8px solid var(--blue);
+        padding: 20px 24px;
+        margin: 20px 0;
+      }
+      .box.warn {
+        background: var(--warm);
+        border-left-color: var(--red);
+      }
+      .box h3 {
+        margin-top: 0;
+      }
+      .box p:last-child,
+      .box ul:last-child,
+      .box ol:last-child {
+        margin-bottom: 0;
+      }
+      .badge {
+        display: inline-block;
+        background: var(--red);
+        color: #fff;
+        font-weight: 700;
+        padding: 0 10px;
+        margin-left: 8px;
+        font-size: 17px;
+      }
+      .next {
+        display: inline-block;
+        background: var(--blue);
+        color: #fff;
+        font-weight: 700;
+        padding: 12px 22px;
+        text-decoration: none;
+        margin: 4px 0 16px;
+      }
+
+      footer {
+        margin-top: 56px;
+        background: var(--ink);
+        color: #fff;
+        padding: 28px 0;
+        font-size: 17px;
+      }
+      a {
+        color: var(--blue);
+      }
+
+      @media (max-width: 760px) {
+        h1 {
+          font-size: 30px;
+        }
+        h2 {
+          font-size: 26px;
+        }
+        header.top p {
+          font-size: 18px;
+        }
+        .three {
+          grid-template-columns: 1fr;
+        }
+        table,
+        thead,
+        tbody,
+        tr,
+        th,
+        td {
+          display: block;
+          width: 100%;
+        }
+        thead {
+          display: none;
+        }
+        tr {
+          border: 1px solid var(--line);
+          margin-bottom: 14px;
+        }
+        th,
+        td {
+          border: 0;
+          border-bottom: 1px solid var(--line);
+        }
+        tbody th {
+          width: 100%;
+        }
+        td[data-l]::before {
+          content: attr(data-l);
+          display: block;
+          font-weight: 700;
+          color: var(--blue);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="top">
+      <div class="wrap">
+        <span class="tag">検討資料・案</span>
+        <h1>2〜3年続くサービスの3案</h1>
+        <p>
+          生成AI活用顧問と支援パックは、1年たつと「満足して卒業」か「不満で終了」のどちらかになります。契約が2〜3年続くサービスを、3つの型で検討しました。
+        </p>
+        <div class="meta">
+          2026年12月14日　価格と成功確率は検討用の案です（税別）。
+        </div>
+      </div>
+    </header>
+
+    <main class="wrap">
+      <section>
+        <h2><span class="no">01</span>結論</h2>
+        <p class="lead">
+          主力に据えるのは、案1「AI業務の共同運用」です。満足した先にも、不満だった先にも続ける理由を作れるのは、この案だけです。
+        </p>
+        <p>
+          今の顧問と支援パックは「できるようになること」を売っています。できても、できなくても終点が来ます。2〜3年続くのは終点のない価値を売る型で、調べた範囲では次の3つでした。
+        </p>
+        <div class="three">
+          <div class="type main">
+            <div class="k">案1<span class="badge">主力</span></div>
+            <div class="t">運用を持ち続ける</div>
+            業務で動くAIの仕組みを、先方と一緒に動かし続ける。
+            <div class="p">月35万円</div>
+          </div>
+          <div class="type">
+            <div class="k">案2</div>
+            <div class="t">所属し続ける</div>
+            経営者どうしの固定グループと、毎月の更新情報。
+            <div class="p">月5万円</div>
+          </div>
+          <div class="type">
+            <div class="k">案3</div>
+            <div class="t">経営の年次に入る</div>
+            3年を1つの商品にし、年ごとにテーマを変える。
+            <div class="p">月30万円 × 36か月</div>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2><span class="no">02</span>3案の比較</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>比べる点</th>
+              <th class="pick">案1　AI業務の共同運用</th>
+              <th>案2　会員制の経営者クラブ</th>
+              <th>案3　AI経営3か年プログラム</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th>売るもの</th>
+              <td class="pick" data-l="案1 共同運用">
+                業務で動くAIの仕組みを、一緒に動かし続ける
+              </td>
+              <td data-l="案2 経営者クラブ">
+                経営者どうしの固定グループと毎月の更新情報
+              </td>
+              <td data-l="案3 3か年プログラム">
+                3年を1商品にし、年ごとにテーマを変える
+              </td>
+            </tr>
+            <tr>
+              <th>価格の案</th>
+              <td class="pick" data-l="案1 共同運用">
+                月35万円。立ち上げ150万円（36か月契約なら不要）
+              </td>
+              <td data-l="案2 経営者クラブ">月5万円（現行のクラブβと同額）</td>
+              <td data-l="案3 3か年プログラム">月30万円 × 36か月</td>
+            </tr>
+            <tr>
+              <th>1社あたり3年の売上</th>
+              <td class="pick" data-l="案1 共同運用">1,260万円〜1,740万円</td>
+              <td data-l="案2 経営者クラブ">180万円</td>
+              <td data-l="案3 3か年プログラム">1,080万円</td>
+            </tr>
+            <tr>
+              <th>満足して卒業</th>
+              <td class="pick" data-l="案1 共同運用">防げる</td>
+              <td data-l="案2 経営者クラブ">防げる</td>
+              <td data-l="案3 3か年プログラム">一部防げる</td>
+            </tr>
+            <tr>
+              <th>不満で終了</th>
+              <td class="pick" data-l="案1 共同運用">防げる</td>
+              <td data-l="案2 経営者クラブ">防げない</td>
+              <td data-l="案3 3か年プログラム">防げない</td>
+            </tr>
+            <tr>
+              <th>成功確率の見立て</th>
+              <td class="pick" data-l="案1 共同運用">
+                <strong>45〜55%</strong>
+              </td>
+              <td data-l="案2 経営者クラブ"><strong>60〜70%</strong></td>
+              <td data-l="案3 3か年プログラム"><strong>30〜40%</strong></td>
+            </tr>
+          </tbody>
+        </table>
+        <p>
+          成功確率は「開始2年後に、2年目の更新率70%以上で黒字運営できている確率」としての見立てで、統計値ではありません。
+        </p>
+      </section>
+
+      <section>
+        <h2><span class="no">03</span>3案の中身と理由</h2>
+
+        <div class="plan main">
+          <h3><span>案1</span>AI業務の共同運用</h3>
+          <p class="one">先方の担当者と一緒に、AIの仕組みを動かし続けます。</p>
+          <table>
+            <tbody>
+              <tr>
+                <th>中身</th>
+                <td>
+                  毎月の点検、モデル更新への追随、四半期ごとの1本追加、効果の報告までを続けます。仕組みは6本まで、当社の稼働は月10時間までです。
+                </td>
+              </tr>
+              <tr>
+                <th>この案を出した理由</th>
+                <td>
+                  不満で終わるのは、教わっても社長が忙しくて自分で動かせないからです。運用を一緒に持てば、その原因がなくなります。モデルの廃止予告は数か月前と短く、作った仕組みは放置すると止まるので、保守の需要は毎年発生します。
+                </td>
+              </tr>
+              <tr>
+                <th>市場規模</th>
+                <td>
+                  生成AIを進めている中規模企業は約12〜15万社と推計しました（中規模約51万社
+                  ×
+                  推進率23〜30%）。年420万円を掛けた理論上の上限は5,000億円規模です。国内BPOは5兆786億円（2024年度）、国内AIエージェント基盤は2029年度に135億円（年率約143%）の予測です。
+                </td>
+              </tr>
+              <tr>
+                <th>実現性</th>
+                <td>
+                  当社は自社で手順書165本・自動実行15本を運用しており、同じ運用を外に出す形です。AI点検整備プランと社内FDE育成が部品として使えます。
+                </td>
+              </tr>
+              <tr>
+                <th>崩れる条件</th>
+                <td>
+                  CIOの稼働が上限になり、10社を超えるなら運用担当の採用が要ります。受託開発の責任を負わないよう、先方のアカウント上で動かし、承認は先方が行う設計が前提です。Gartnerはエージェント案件の4割超が2027年末までに中止されると予測しています。
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="plan">
+          <h3><span>案2</span>会員制の経営者クラブ</h3>
+          <p class="one">成果物ではなく、所属が続ける理由になります。</p>
+          <table>
+            <tbody>
+              <tr>
+                <th>中身</th>
+                <td>
+                  8〜12名の固定グループで月例会を開き、当社の手順書を毎月配信し、会食と会員間のご紹介を組み合わせます。
+                </td>
+              </tr>
+              <tr>
+                <th>この案を出した理由</th>
+                <td>
+                  所属が継続の理由になるので、卒業という考え方が薄くなります。EOの会員更新率は91.4%、Vistageの平均在籍は5年超です。
+                </td>
+              </tr>
+              <tr>
+                <th>市場規模</th>
+                <td>
+                  当面の母数は、顧問の導入者88人とセミナー受講者35,000人です。100名で年6,000万円になります。
+                </td>
+              </tr>
+              <tr>
+                <th>実現性</th>
+                <td>
+                  クラブβと会食の仕組みが既にあり、3案で最も早く始められます。
+                </td>
+              </tr>
+              <tr>
+                <th>崩れる条件</th>
+                <td>
+                  単価が顧問の4分の1で、月例会は代表の時間を使います。不満で終わった方の受け皿にはなりません。
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <div class="plan">
+          <h3><span>案3</span>AI経営3か年プログラム</h3>
+          <p class="one">終点を3年目に置き直す売り方です。</p>
+          <table>
+            <tbody>
+              <tr>
+                <th>中身</th>
+                <td>
+                  1年目はご本人、2年目は幹部、3年目は事業と、年ごとにテーマを変えます。四半期の経営会議と、年1回の投資計画・社内規程の見直しを付けます。
+                </td>
+              </tr>
+              <tr>
+                <th>この案を出した理由</th>
+                <td>
+                  国のAI基本計画は毎年見直され、改正個人情報保護法の施行も控えています。年次で見直す理由が外にあります。
+                </td>
+              </tr>
+              <tr>
+                <th>市場規模</th>
+                <td>
+                  対象は今の顧問と同じで、1社あたりが240万円から1,080万円に伸びます。米国の外部AI担当役員は月8,900〜14,000ドルが目安です。
+                </td>
+              </tr>
+              <tr>
+                <th>実現性</th>
+                <td>
+                  今ある顧問・幹部向け強化・コックピットを年ごとに並べ直す形で、すぐ用意できます。
+                </td>
+              </tr>
+              <tr>
+                <th>崩れる条件</th>
+                <td>
+                  中身は既存メニューの束ね直しで、人に依存する点が変わりません。外部AI担当役員の継続年数は販売側の申告で6〜24か月しかなく、3年続く根拠が弱いです。
+                </td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <section>
+        <h2><span class="no">04</span>進め方の推奨</h2>
+        <div class="box">
+          <ol>
+            <li>2027年1〜3月に、満了が近い顧問先3社で案1を試します。</li>
+            <li>並行して、案2を卒業した方の受け皿として本格化します。</li>
+            <li>
+              案3は単独の商品にせず、新規の顧問契約時に「2年目は案1か案2へ」と織り込む売り方として使います。
+            </li>
+          </ol>
+        </div>
+        <p>案1の中身・価格・体制・試し方は、別の設計書にまとめています。</p>
+        <a class="next" href="../ai-joint-ops-plan-20261214/index.html"
+          >案1の商品設計書を開く</a
+        >
+      </section>
+
+      <section>
+        <h2><span class="no">05</span>数字の確かさと出典</h2>
+        <div class="box warn">
+          <ul>
+            <li>価格と成功確率は、検討用に置いた案と見立てです。</li>
+            <li>
+              市場の数字は検索結果の要約をもとにしており、原典は確認していません。社外の資料に使う前に確認が要ります。
+            </li>
+            <li>
+              顧問を満了した先の終了理由（満足と不満の比率）は実測していません。この比率で案1と案2の優先順位が変わります。
+            </li>
+            <li>
+              2026年12月5日の継続メニュー案は、同じ中身を薄くした形なので、受け皿にはなっても年数は伸びにくいと見ています。
+            </li>
+          </ul>
+        </div>
+        <p>
+          <a href="https://www.tsr-net.co.jp/data/detail/1201667_1527.html"
+            >東京商工リサーチ 生成AIに関する調査</a
+          >／
+          <a href="https://www.yano.co.jp/press-release/show/press_id/3973"
+            >矢野経済研究所 BPO市場</a
+          >／
+          <a href="https://it.impress.co.jp/articles/-/28295"
+            >ITR AIエージェント基盤市場（IT Leaders）</a
+          >／
+          <a
+            href="https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027"
+            >Gartner 2025年6月25日</a
+          >／
+          <a href="https://vistage.com/about-vistage/what-is-vistage/"
+            >Vistage</a
+          >／
+          <a href="https://www8.cao.go.jp/cstp/ai/ai_plan/ai_plan.html"
+            >内閣府 人工知能基本計画</a
+          >／
+          <a
+            href="https://www.chusho.meti.go.jp/pamflet/hakusyo/2025/PDF/chusho/09Hakusyo_fuzokutoukei_web.pdf"
+            >中小企業白書2025 付属統計</a
+          >
+        </p>
+      </section>
+    </main>
+
+    <footer>
+      <div class="wrap">株式会社コミクス　検討資料（2026年12月14日）</div>
+    </footer>
+  </body>
+</html>
